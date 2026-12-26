@@ -14,6 +14,6 @@ while True:
         break
     result = model.invoke(chat_history)
     chat_history.append(AIMessage(content=result.content))
-    print("Verdodit AI: ", result.content)
+    print("Vardodit AI: ", result.content)
 
 print(chat_history)
