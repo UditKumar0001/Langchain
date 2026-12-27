@@ -8,7 +8,7 @@ model = ChatOpenAI(model= 'gpt-5.4', temperature=0.3, max_completion_tokens=600)
 
 # schema
 class Review(TypedDict):
-    key_themes: Annotated[list[str],"Write down all the key themes discussedin the review in a list"]
+    key_themes: Annotated[list[str],"Write down all the key themes discussed in the review in a list"]
     summary: Annotated[str, "A brief summary of the review"]
     sentiment: Annotated[Literal["pos","neg"], "Return sentiment of the review either positive, negative or neutral"]
     pros: Annotated[Optional[list[str]], "Write down all the pros inside a list"]
